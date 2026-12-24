@@ -7,7 +7,7 @@ body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-ser
 .topbar-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .site-header{background:#fff;padding:16px 0;border-bottom:1px solid #e3e8ec}
 .header-inner{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-.logo{text-decoration:none;line-height:1.1}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1.1}.site-logo{width:60px;height:60px;border-radius:50%;object-fit:cover;flex-shrink:0}
 .logo-line{display:block;color:var(--navy);font-weight:900;font-size:1.9rem;letter-spacing:.04em}
 .logo-sub{display:block;color:var(--red);font-weight:800;font-size:.95rem;letter-spacing:.08em}
 .site-header nav a{color:var(--navy);text-decoration:none;margin:0 10px;font-weight:600}
