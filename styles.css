@@ -19,7 +19,7 @@ body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-ser
 .button-blue:hover{background:#153a9e}
 .button-navy{background:var(--navy)}
 .button-navy:hover{background:var(--navy-dark)}
-.hero{background:linear-gradient(115deg,#0a1f44 0%,#123a6b 45%,#7a2a3a 75%,#c96a3b 100%);color:#fff;padding:64px 0}
+.hero{background-image:url("hero-london.jpg");background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;padding:64px 0 56px}
 .hero-panel{background:rgba(10,31,68,.82);border-radius:12px;padding:36px;max-width:620px}
 .hero h1{font-size:2.4rem;line-height:1.15;margin:0 0 12px}
 .hero p{font-size:1.15rem;margin:0 0 20px}
@@ -36,10 +36,7 @@ body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-ser
 .directory-intro h2{color:var(--navy)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:10px 20px 32px}
 .card{border:1px solid #e3e8ec;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 2px 8px rgba(10,31,68,.08)}
-.card-image{min-height:170px;display:flex;align-items:flex-end;padding:16px;color:#fff;font-weight:700}
-.card-image-about{background:linear-gradient(160deg,#0a1f44,#123a6b 45%,#c96a3b);}
-.card-image-membership{background:linear-gradient(135deg,#0a1f44,#d90429)}
-.card-image-events{background:linear-gradient(135deg,#d90429,#0a1f44)}
+.card-image{display:block;width:100%;height:200px;object-fit:cover}
 .card-body{padding:20px}
 .card-body h2{color:var(--navy);margin-top:0}
 .contact{padding:0 20px 32px}
@@ -49,4 +46,4 @@ footer{background:var(--navy);color:#fff;padding:32px 0}
 footer a{color:#fff}
 .footer-tagline{font-size:1.25rem;font-weight:800;margin-top:0}
 footer p{margin:6px 0}
-@media(max-width:700px){.hero h1{font-size:1.8rem}.hero-panel{padding:24px}.tiles,.cards{grid-template-columns:1fr}.header-inner{justify-content:center;text-align:center}.logo-line{font-size:1.6rem}}
+@media(max-width:700px){.hero h1{font-size:1.8rem}.hero-panel{padding:24px}.tiles,.cards{grid-template-columns:1fr}}
